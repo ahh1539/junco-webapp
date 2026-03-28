@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" width="400" height="440">
+  <defs>
+    <filter id="paper" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="4" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="grayNoise"/>
+      <feComposite in="SourceGraphic" in2="grayNoise" operator="arithmetic" k1="0" k2="0.97" k3="0.05" k4="0"/>
+    </filter>
+  </defs>
+
+  <!-- Page background -->
+  <rect width="400" height="440" fill="#ede9e1"/>
+
+  <!-- Stamp body -->
+  <rect x="18" y="18" width="364" height="404" fill="#e6e2da"/>
+
+  <!-- === PERFORATIONS === -->
+  <!-- Top edge (y=18) -->
+  <circle cx="36"  cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="54"  cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="72"  cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="90"  cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="108" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="126" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="144" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="162" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="180" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="198" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="216" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="234" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="252" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="270" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="288" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="306" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="324" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="342" cy="18" r="8.5" fill="#ede9e1"/>
+  <circle cx="360" cy="18" r="8.5" fill="#ede9e1"/>
+
+  <!-- Bottom edge (y=422) -->
+  <circle cx="36"  cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="54"  cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="72"  cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="90"  cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="108" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="126" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="144" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="162" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="180" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="198" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="216" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="234" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="252" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="270" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="288" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="306" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="324" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="342" cy="422" r="8.5" fill="#ede9e1"/>
+  <circle cx="360" cy="422" r="8.5" fill="#ede9e1"/>
+
+  <!-- Left edge (x=18) -->
+  <circle cx="18" cy="36"  r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="54"  r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="72"  r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="90"  r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="108" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="126" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="144" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="162" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="180" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="198" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="216" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="234" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="252" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="270" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="288" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="306" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="324" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="342" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="360" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="378" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="396" r="8.5" fill="#ede9e1"/>
+  <circle cx="18" cy="414" r="8.5" fill="#ede9e1"/>
+
+  <!-- Right edge (x=382) -->
+  <circle cx="382" cy="36"  r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="54"  r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="72"  r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="90"  r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="108" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="126" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="144" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="162" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="180" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="198" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="216" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="234" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="252" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="270" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="288" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="306" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="324" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="342" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="360" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="378" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="396" r="8.5" fill="#ede9e1"/>
+  <circle cx="382" cy="414" r="8.5" fill="#ede9e1"/>
+
+  <!-- === INNER BORDER === -->
+  <rect x="36" y="36" width="328" height="368" fill="none" stroke="#1c1a17" stroke-width="2.5"/>
+
+  <!-- === TURNTABLE BODY === -->
+  <rect x="46" y="46" width="308" height="348" rx="2" fill="#e0dcd3" stroke="#1c1a17" stroke-width="3"/>
+
+  <!-- === VINYL RECORD / PLATTER === -->
+  <circle cx="178" cy="218" r="112" fill="#b8b4ab" stroke="#1c1a17" stroke-width="3.5"/>
+
+  <!-- Vinyl grooves -->
+  <circle cx="178" cy="218" r="108" fill="none" stroke="#1c1a17" stroke-width="0.8"/>
+  <circle cx="178" cy="218" r="102" fill="none" stroke="#1c1a17" stroke-width="0.7"/>
+  <circle cx="178" cy="218" r="96"  fill="none" stroke="#1c1a17" stroke-width="0.7"/>
+  <circle cx="178" cy="218" r="90"  fill="none" stroke="#1c1a17" stroke-width="0.7"/>
+  <circle cx="178" cy="218" r="84"  fill="none" stroke="#1c1a17" stroke-width="0.7"/>
+  <circle cx="178" cy="218" r="78"  fill="none" stroke="#1c1a17" stroke-width="0.6"/>
+  <circle cx="178" cy="218" r="72"  fill="none" stroke="#1c1a17" stroke-width="0.6"/>
+  <circle cx="178" cy="218" r="66"  fill="none" stroke="#1c1a17" stroke-width="0.6"/>
+  <circle cx="178" cy="218" r="60"  fill="none" stroke="#1c1a17" stroke-width="0.6"/>
+  <circle cx="178" cy="218" r="54"  fill="none" stroke="#1c1a17" stroke-width="0.5"/>
+
+  <!-- Lead-in groove separator -->
+  <circle cx="178" cy="218" r="47" fill="#9a9690" stroke="#1c1a17" stroke-width="1.5"/>
+
+  <!-- Center label -->
+  <circle cx="178" cy="218" r="44" fill="#1c1a17"/>
+
+  <!-- Label detail ring -->
+  <circle cx="178" cy="218" r="30" fill="none" stroke="#e6e2da" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- Spindle hole -->
+  <circle cx="178" cy="218" r="5.5" fill="#e0dcd3"/>
+
+  <!-- === TONEARM ASSEMBLY === -->
+  <circle cx="272" cy="96" r="15" fill="#1c1a17"/>
+  <circle cx="272" cy="96" r="9"  fill="#d0ccc3"/>
+  <circle cx="272" cy="96" r="4"  fill="#1c1a17"/>
+
+  <line x1="272" y1="96" x2="318" y2="70" stroke="#1c1a17" stroke-width="5.5" stroke-linecap="round"/>
+  <rect x="312" y="58" width="20" height="26" rx="10" fill="#1c1a17"/>
+  <rect x="315" y="61" width="7" height="20" rx="4" fill="#7a7672"/>
+
+  <line x1="272" y1="96" x2="224" y2="154" stroke="#1c1a17" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="224" y1="154" x2="208" y2="174" stroke="#1c1a17" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="198" y="170" width="20" height="12" rx="3" fill="#1c1a17" transform="rotate(-35 208 176)"/>
+  <line x1="200" y1="180" x2="195" y2="194" stroke="#1c1a17" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="194" cy="196" r="3" fill="#1c1a17"/>
+
+  <!-- === CONTROL PANEL === -->
+  <rect x="300" y="110" width="48" height="140" rx="4" fill="#cac6bc" stroke="#1c1a17" stroke-width="2.5"/>
+
+  <rect x="310" y="120" width="5" height="78" rx="2.5" fill="#1c1a17"/>
+  <rect x="304" y="147" width="17" height="11" rx="2.5" fill="#1c1a17"/>
+  <line x1="306" y1="152.5" x2="319" y2="152.5" stroke="#cac6bc" stroke-width="1.5"/>
+
+  <rect x="326" y="120" width="5" height="78" rx="2.5" fill="#1c1a17"/>
+  <rect x="320" y="164" width="17" height="11" rx="2.5" fill="#1c1a17"/>
+  <line x1="322" y1="169.5" x2="335" y2="169.5" stroke="#cac6bc" stroke-width="1.5"/>
+
+  <rect x="342" y="120" width="5" height="78" rx="2.5" fill="#1c1a17"/>
+  <rect x="336" y="136" width="17" height="11" rx="2.5" fill="#1c1a17"/>
+  <line x1="338" y1="141.5" x2="351" y2="141.5" stroke="#cac6bc" stroke-width="1.5"/>
+
+  <rect x="304" y="210" width="40" height="32" rx="3" fill="#1c1a17"/>
+  <rect x="308" y="214" width="32" height="20" rx="2" fill="#8a9a7a"/>
+  <line x1="308" y1="218" x2="340" y2="218" stroke="#1c1a17" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="308" y1="222" x2="340" y2="222" stroke="#1c1a17" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="308" y1="226" x2="340" y2="226" stroke="#1c1a17" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="308" y1="230" x2="340" y2="230" stroke="#1c1a17" stroke-width="0.5" stroke-opacity="0.4"/>
+
+  <circle cx="309" cy="248" r="3.5" fill="#1c1a17"/>
+  <circle cx="320" cy="248" r="3.5" fill="#1c1a17"/>
+  <circle cx="331" cy="248" r="3.5" fill="#1c1a17"/>
+  <circle cx="342" cy="248" r="3.5" fill="#1c1a17"/>
+
+  <!-- Corner accents -->
+  <rect x="50" y="50" width="16" height="16" rx="1" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <rect x="54" y="54" width="8" height="8" rx="0.5" fill="#1c1a17"/>
+  <rect x="286" y="50" width="16" height="16" rx="1" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <rect x="290" y="54" width="8" height="8" rx="0.5" fill="#1c1a17"/>
+
+  <!-- "1948" label -->
+  <text x="252" y="375" font-family="'Georgia', 'Times New Roman', serif" font-size="32" font-weight="bold" fill="#1c1a17" letter-spacing="4" text-anchor="middle">1948</text>
+
+  <!-- Paper texture overlay -->
+  <rect x="18" y="18" width="364" height="404" fill="url(#paper)" opacity="0.06" pointer-events="none"/>
+</svg>
